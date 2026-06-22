@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shane Doherty — Software Engineer</title>
+<meta name="description" content="Shane Doherty — software engineer in Belfast building mobile, full-stack, and on-device AI software. Final-year BEng (First Class track) at Queen's University Belfast.">
+<meta name="author" content="Shane Doherty">
+<link rel="canonical" href="https://shane13447.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shane Doherty — Software Engineer">
+<meta property="og:description" content="Mobile, full-stack, and on-device AI software. Final-year BEng at Queen's University Belfast.">
+<meta property="og:url" content="https://shane13447.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- ===================== BOOT OVERLAY (signature) ===================== -->
+<div id="boot" aria-hidden="true"><div class="log" id="bootlog"></div></div>
+
+<nav><div class="wrap">
+  <span class="brand">shane-doherty</span>
+  <ul>
+    <li><a href="#about">about</a></li>
+    <li><a href="#work">work</a></li>
+    <li><a href="#experience">experience</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+  <span class="clock" id="clock"><span class="dot">●</span> --:--:-- BELFAST</span>
+</div></nav>
+
+<!-- ===================== HERO ===================== -->
+<header><div class="wrap">
+  <div class="hero">
+    <div class="reveal">
+      <div class="eyebrow">software_engineer</div>
+      <h1>Shane <span class="hl">Doherty</span></h1>
+      <p class="lede">Building mobile, full-stack &amp; on-device AI. Final-year BEng at Queen's University Belfast, doubling as an IT technician. I ship code that's correct and that holds up under real hardware and real users.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">./view-work</a>
+        <a class="btn" href="https://github.com/shane13447">github</a>
+        <a class="btn" href="https://www.linkedin.com/in/shane-doherty-shorts/">linkedin</a>
+      </div>
+    </div>
+    <!-- SIGNATURE: live status panel -->
+    <div class="statuspanel reveal" id="statuspanel">
+      <div class="ph"><span>SYSTEM STATUS</span><span id="uptime">uptime 3y</span></div>
+      <div class="row"><span class="k">state</span><span class="v ok"><span class="blink"></span>available for work</span></div>
+      <div class="row"><span class="k">location</span><span class="v">Belfast, UK · remote</span></div>
+      <div class="row"><span class="k">role</span><span class="v">software engineer</span></div>
+      <div class="row"><span class="k">now building</span><span class="v">IronLogic</span></div>
+      <div class="row"><span class="k">local time</span><span class="v" id="paneltime">--:--:--</span></div>
+      <div class="row"><span class="k">graduating</span><span class="v">2026</span></div>
+    </div>
+  </div>
+</div></header>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="about"><div class="wrap">
+  <div class="label reveal">about</div>
+  <h2 class="reveal">Methodical, grounded, hands-on.</h2>
+  <p class="reveal">I'm a final-year software engineering student who also works as an <strong>IT technician at Queen's</strong> — supporting 200+ machines across six labs used by thousands of staff and students. That keeps me grounded: I care about correctness <em>and</em> about software surviving the real world.</p>
+  <p class="reveal">Lately I've gone deep on <strong>on-device AI</strong> — quantised LLMs running locally, token-efficient protocols, and deterministic repair pipelines that keep models honest. I work calmly, learn new stacks fast, and document as I go. I'm graduating in 2026 and looking for software engineering roles.</p>
+</div></section>
+
+<!-- ===================== WORK ===================== -->
+<section id="work"><div class="wrap">
+  <div class="label reveal">selected_work</div>
+  <h2 class="reveal">Projects <span class="mono" style="color:var(--faint);font-size:1rem;font-weight:400">— services running</span></h2>
+
+  <div class="services stagger">
+    <div class="service">
+      <div class="top"><h3>IronLogic</h3><div class="badges"><span class="badge tests">930 tests</span><span class="badge run">running</span></div></div>
+      <p class="desc">Offline-first fitness tracker with an on-device AI coach — Llama 3.2 running locally via Executorch, plus a deterministic repair pipeline (parsing, fuzzy-matching, rules) to curb hallucinations. Multi-day programs, live workout logging, auto-progression, and a flat-file → relational SQLite migration. 40 test suites, 930 passing tests.</p>
+      <div class="tags"><span class="tag">TypeScript</span><span class="tag">React Native</span><span class="tag">Expo Router</span><span class="tag">SQLite</span><span class="tag">Executorch</span><span class="tag">On-device LLM</span></div>
+      <div class="links"><a class="lnk" href="https://github.com/shane13447/IronLogic">git clone →</a></div>
+    </div>
+
+    <div class="service">
+      <div class="top"><h3>Cloud Performance Platform</h3><div class="badges"><span class="badge live">live on AWS</span><span class="badge priv">private</span></div></div>
+      <p class="desc">Full-stack employee-performance platform: FastAPI on AWS Lambda, Aurora Serverless v2 Postgres, a React + MUI PWA, Terraform infrastructure-as-code, JWT/RBAC auth, and an audited change-request approval workflow with an analytics dashboard. Deployed live behind CloudFront.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Terraform</span><span class="tag">AWS Lambda</span><span class="tag">Postgres</span></div>
+    </div>
+
+    <div class="service">
+      <div class="top"><h3>Spotify Liked-Songs Mirror</h3><div class="badges"><span class="badge run">automated</span></div></div>
+      <p class="desc">A small, finished automation bot that mirrors private Liked Songs into a public playlist every hour via GitHub Actions — OAuth refresh-token auth, paginated ingestion, dedup/filtering, batched updates, and retry/error recovery with persisted state.</p>
+      <div class="tags"><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Spotify API</span><span class="tag">OAuth</span><span class="tag">GitHub Actions</span></div>
+      <div class="links"><a class="lnk" href="https://github.com/shane13447/SpotifyLikedSongsMirrorBot">git clone →</a></div>
+    </div>
+
+    <div class="service">
+      <div class="top"><h3>Hermes</h3><div class="badges"><span class="badge priv">private</span></div></div>
+      <p class="desc">A voice-first Windows assistant built safety-first: local speech-to-text → reasoning with DeepSeek → typed tool requests behind an explicit approval gate → audited desktop control. Tray GUI, structured logging, and a clear boundary between reasoning and action.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">DeepSeek</span><span class="tag">LLM tool-use</span><span class="tag">Speech-to-text</span></div>
+    </div>
+
+    <div class="service">
+      <div class="top"><h3>DishDecider</h3><div class="badges"><span class="badge priv">private</span></div></div>
+      <p class="desc">AI meal-planning mobile app: weekly meal generation, swipeable recipe cards (keep/swap), servings auto-scaling, and an auto-generated, de-duplicated shopping list. Hybrid Spoonacular + LLM pipeline with server-side rate limiting, a daily-budget circuit-breaker, and concurrency-safe versioned reducers.</p>
+      <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Supabase</span><span class="tag">Deno Edge</span><span class="tag">PostgreSQL</span></div>
+    </div>
+
+    <div class="service">
+      <div class="top"><h3>SpeechToTextLocal</h3><div class="badges"><span class="badge priv">private</span></div></div>
+      <p class="desc">A fully offline dictation utility: a global hotkey records audio, whisper.cpp transcribes locally, an Ollama model cleans up the text, and the result is pasted straight into the active window. No cloud, no API keys — a clean, self-contained local-AI tool.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">whisper.cpp</span><span class="tag">Ollama</span><span class="tag">Local AI</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience"><div class="wrap">
+  <div class="label reveal">experience</div>
+  <h2 class="reveal">Where I've worked</h2>
+  <div class="timeline reveal">
+    <div class="tl-item">
+      <div class="when">Aug 2024 — Present</div>
+      <h3>IT Technician — EEECS</h3>
+      <div class="where">Queen's University Belfast</div>
+      <ul>
+        <li>Support 200+ computers across six university labs; handle ~2–20 tickets a day on the internal system.</li>
+        <li>Active Directory account tasks, Windows 11 lab deployments with Symantec Ghost imaging, domain joining and OS installs.</li>
+        <li>Diagnose Tier 1 &amp; 2 hardware/software/BIOS/networking faults; 3D-printed custom replacement parts to extend legacy kit.</li>
+        <li>Maintain asset documentation and procedures; trained a new apprentice technician; supported esports tournaments &amp; hackathons.</li>
+      </ul>
+    </div>
+    <div class="tl-item">
+      <div class="when">Jun 2023 — Aug 2023</div>
+      <h3>Summer Research Intern</h3>
+      <div class="where">Queen's University Belfast</div>
+      <ul>
+        <li>Investigated novel variants of belief-propagation algorithms and evaluated them on new datasets.</li>
+        <li>Ran an independent literature review and rapidly upskilled in Unix and C++ to build and validate experiments.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills"><div class="wrap">
+  <div class="label reveal">toolkit</div>
+  <h2 class="reveal">What I work with</h2>
+  <div class="skillgrid stagger">
+    <div><h4>languages</h4><p>TypeScript, JavaScript, Python, C#, Java, SQL, C++</p></div>
+    <div><h4>mobile / frontend</h4><p>React Native, Expo, React, NativeWind / Tailwind</p></div>
+    <div><h4>backend / data</h4><p>Supabase, Deno, PostgreSQL, SQLite, .NET, REST APIs</p></div>
+    <div><h4>ai_engineering</h4><p>On-device LLM inference, Llama 3.2 / Executorch, prompt protocol design, deterministic output repair</p></div>
+    <div><h4>devops / testing</h4><p>Docker, GitHub Actions CI/CD, Jest, Vitest, Playwright, pytest, JUnit</p></div>
+    <div><h4>it / systems</h4><p>Active Directory, Windows deployment &amp; imaging, hardware troubleshooting, networking fundamentals</p></div>
+  </div>
+</div></section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education"><div class="wrap">
+  <div class="label reveal">education</div>
+  <h2 class="reveal">Education</h2>
+  <div class="timeline reveal">
+    <div class="tl-item">
+      <div class="when">Sep 2022 — 2026 (expected)</div>
+      <h3>BEng Software Engineering</h3>
+      <div class="where">Queen's University Belfast</div>
+      <ul>
+        <li>On track for First Class Honours; includes a Year of Professional Experience (placement — passed).</li>
+        <li>Top modules: Data Structures &amp; Algorithms 92%, Systems Security &amp; Cryptography 89%, Procedural Programming 87%.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="contact"><div class="wrap">
+  <div class="label reveal">contact</div>
+  <h2 class="reveal">Open to software engineering roles.</h2>
+  <div class="box reveal">
+    <p class="note">Graduating 2026 · Belfast / remote. Happy to talk about mobile, full-stack, or AI-adjacent work.</p>
+    <a class="row" href="mailto:shanedort13447@gmail.com"><span class="k">email</span> shanedort13447@gmail.com</a>
+    <a class="row" href="https://www.linkedin.com/in/shane-doherty-shorts/"><span class="k">linkedin</span> /in/shane-doherty-shorts</a>
+    <a class="row" href="https://github.com/shane13447"><span class="k">github</span> /shane13447</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Shane Doherty — built with plain HTML &amp; CSS, hosted on GitHub Pages</div></footer>
+
+<script src="main.js"></script>
+</body>
+</html>
