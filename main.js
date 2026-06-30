@@ -27,7 +27,7 @@
   function runBoot() {
     var lines = [
       "> shane@belfast: initialising profile…",
-      "> mounting /about /work /experience … <span class='ok'>ok</span>",
+      "> mounting /about /work /homelab /experience … <span class='ok'>ok</span>",
       "> loading services [<span class='pri'>6</span>] … <span class='ok'>ok</span>",
       "> establishing uplink … <span class='ok'>ok</span>",
       "> status: <span class='ok'>ready</span>"

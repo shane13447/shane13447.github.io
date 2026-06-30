@@ -29,6 +29,7 @@
   <ul>
     <li><a href="#about">about</a></li>
     <li><a href="#work">work</a></li>
+    <li><a href="#homelab">homelab</a></li>
     <li><a href="#experience">experience</a></li>
     <li><a href="#skills">skills</a></li>
     <li><a href="#contact">contact</a></li>
@@ -113,6 +114,50 @@
       <p class="desc">A fully offline dictation utility: a global hotkey records audio, whisper.cpp transcribes locally, an Ollama model cleans up the text, and the result is pasted straight into the active window. No cloud, no API keys — a clean, self-contained local-AI tool.</p>
       <div class="tags"><span class="tag">Python</span><span class="tag">whisper.cpp</span><span class="tag">Ollama</span><span class="tag">Local AI</span></div>
     </div>
+  </div>
+</div></section>
+
+<!-- ===================== HOMELAB ===================== -->
+<section id="homelab"><div class="wrap">
+  <div class="label reveal">self_hosted</div>
+  <h2 class="reveal">Homelab <span class="mono" style="color:var(--faint);font-size:1rem;font-weight:400">— one box, the whole stack</span></h2>
+  <p class="lede reveal">A Dell OptiPlex Micro I run as a private cloud — media streaming, game servers, and network-wide ad-blocking. Every service is containerised with <strong>Docker</strong> and reachable from anywhere over an encrypted <strong>WireGuard</strong> tunnel. Built open-source and security-hardened, end to end.</p>
+
+  <div class="host reveal">
+    <div class="bar">
+      <span class="hostname"><span class="dot">●</span> optiplex-micro</span>
+      <span class="meta">19 services · self-hosted</span>
+    </div>
+    <div class="spec"><b>Intel i5-10500T</b> · 32 GB RAM · 512 GB NVMe + 4 TB · <b>Ubuntu Server 24.04 LTS</b></div>
+  </div>
+
+  <div class="rack stagger">
+    <div class="group">
+      <h4>media</h4>
+      <div class="svc"><span class="led"></span><span class="nm">Jellyfin</span><span class="role">stream the library</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Jellyseerr</span><span class="role">search &amp; request</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Sonarr · Radarr</span><span class="role">fetch automatically</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Prowlarr</span><span class="role">indexer manager</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Bazarr</span><span class="role">subtitles</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">qBittorrent</span><span class="role">VPN-isolated</span></div>
+    </div>
+    <div class="group">
+      <h4>network</h4>
+      <div class="svc"><span class="led"></span><span class="nm">Pi-hole</span><span class="role">DNS ad-block</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">WireGuard</span><span class="role">remote access</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">DuckDNS</span><span class="role">dynamic DNS</span></div>
+    </div>
+    <div class="group">
+      <h4>game &amp; ops</h4>
+      <div class="svc"><span class="led"></span><span class="nm">Pterodactyl</span><span class="role">game-server panel</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">All The Mods 10</span><span class="role">modded Minecraft</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Portainer</span><span class="role">container mgmt</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Watchtower</span><span class="role">auto-updates</span></div>
+    </div>
+  </div>
+
+  <div class="tags reveal">
+    <span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">Networking</span><span class="tag">WireGuard VPN</span><span class="tag">DNS</span><span class="tag">Reverse Tunnel</span><span class="tag">Self-hosted</span><span class="tag">Security-hardened</span>
   </div>
 </div></section>
 
