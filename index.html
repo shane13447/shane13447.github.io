@@ -121,12 +121,12 @@
 <section id="homelab"><div class="wrap">
   <div class="label reveal">self_hosted</div>
   <h2 class="reveal">Homelab <span class="mono" style="color:var(--faint);font-size:1rem;font-weight:400">— one box, the whole stack</span></h2>
-  <p class="lede reveal">A Dell OptiPlex Micro I run as a private cloud — media streaming, game servers, network-wide ad-blocking, and a self-hosted <strong>AI assistant</strong> that plans my calendar, triages my email into events, and nudges me on Telegram — all on an open-source model with zero data retention. Every service is containerised with <strong>Docker</strong> and reachable from anywhere over an encrypted <strong>WireGuard</strong> tunnel. Built open-source and security-hardened, end to end.</p>
+  <p class="lede reveal">A Dell OptiPlex Micro I run as a private cloud — media streaming, game servers, network-wide ad-blocking, and a self-hosted <strong>AI assistant</strong> that plans my calendar, flags time-sensitive email, and nudges me on Telegram — all on an open-source model with zero data retention. Every service is containerised with <strong>Docker</strong> and reachable from anywhere over an encrypted <strong>WireGuard</strong> tunnel. Built open-source and security-hardened, end to end.</p>
 
   <div class="host reveal">
     <div class="bar">
       <span class="hostname"><span class="dot">●</span> optiplex-micro</span>
-      <span class="meta">26 services · self-hosted</span>
+      <span class="meta">30 services · self-hosted</span>
     </div>
     <div class="spec"><b>Intel i5-10500T</b> · 32 GB RAM · 512 GB NVMe + 4 TB · <b>Ubuntu Server 24.04 LTS</b></div>
   </div>
@@ -140,6 +140,7 @@
       <div class="svc"><span class="led"></span><span class="nm">Prowlarr</span><span class="role">indexer manager</span></div>
       <div class="svc"><span class="led"></span><span class="nm">Bazarr</span><span class="role">subtitles</span></div>
       <div class="svc"><span class="led"></span><span class="nm">qBittorrent</span><span class="role">VPN-isolated</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Decluttarr</span><span class="role">self-healing queue</span></div>
     </div>
     <div class="group">
       <h4>network</h4>
@@ -151,6 +152,7 @@
       <h4>game &amp; ops</h4>
       <div class="svc"><span class="led"></span><span class="nm">Pterodactyl</span><span class="role">game-server panel</span></div>
       <div class="svc"><span class="led"></span><span class="nm">All The Mods 10</span><span class="role">modded Minecraft</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Project Zomboid</span><span class="role">survival server</span></div>
       <div class="svc"><span class="led"></span><span class="nm">Portainer</span><span class="role">container mgmt</span></div>
       <div class="svc"><span class="led"></span><span class="nm">Cockpit</span><span class="role">server health</span></div>
       <div class="svc"><span class="led"></span><span class="nm">Watchtower</span><span class="role">auto-updates</span></div>
@@ -158,8 +160,8 @@
     <div class="group">
       <h4>assistant</h4>
       <div class="svc"><span class="led"></span><span class="nm">Hermes</span><span class="role">AI event assistant</span></div>
-      <div class="svc"><span class="led"></span><span class="nm">Calendar &amp; reminders</span><span class="role">event store · Telegram nudges</span></div>
-      <div class="svc"><span class="led"></span><span class="nm">Email intake</span><span class="role">daily inbox → events</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Calendar &amp; reminders</span><span class="role">events, attendees · Telegram nudges</span></div>
+      <div class="svc"><span class="led"></span><span class="nm">Urgent-email watch</span><span class="role">time-sensitive mail → Telegram</span></div>
       <div class="svc"><span class="led"></span><span class="nm">SearXNG</span><span class="role">private meta-search</span></div>
       <div class="svc"><span class="led"></span><span class="nm">Firecrawl</span><span class="role">on-demand extraction</span></div>
     </div>
