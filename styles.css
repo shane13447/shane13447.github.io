@@ -292,8 +292,8 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--primary); outline
   width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0;
   background: var(--lime); box-shadow: 0 0 7px rgba(163,230,53,.55);
 }
-#homelab .svc .nm { font-family: var(--mono); font-size: .84rem; color: var(--ink); }
-#homelab .svc .role { font-family: var(--body); font-size: .8rem; color: var(--muted); margin-left: auto; text-align: right; white-space: nowrap; }
+#homelab .svc .nm { font-family: var(--mono); font-size: .84rem; color: var(--ink); white-space: nowrap; flex-shrink: 0; }
+#homelab .svc .role { font-family: var(--body); font-size: .8rem; color: var(--muted); margin-left: auto; text-align: right; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 
 @media (prefers-reduced-motion: reduce) {
   #homelab .host .bar::after { animation: none !important; }
