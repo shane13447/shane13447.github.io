@@ -97,6 +97,27 @@
     revealEls.forEach(function (el) { io.observe(el); });
   }
 
+  /* ---- 4b. Mobile nav toggle ----------------------------------
+     Independent of the active-section highlighting below: this only
+     toggles the "open" class / aria-expanded state, it never touches
+     the "active" class those links get, so the two features don't fight. */
+  var navToggle = document.getElementById("navtoggle");
+  var navList = document.getElementById("navlist");
+  if (navToggle && navList) {
+    navToggle.addEventListener("click", function () {
+      var willOpen = navToggle.getAttribute("aria-expanded") !== "true";
+      navToggle.setAttribute("aria-expanded", String(willOpen));
+      navList.classList.toggle("open", willOpen);
+    });
+    // Close the menu once a link is chosen, so the dropdown doesn't linger.
+    navList.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        navToggle.setAttribute("aria-expanded", "false");
+        navList.classList.remove("open");
+      }
+    });
+  }
+
   /* ---- 5. Active-section nav --------------------------------- */
   var navLinks = Array.prototype.slice.call(document.querySelectorAll("nav a"));
   var sections = navLinks
